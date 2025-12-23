@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Mikail MJ</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Times New Roman", Times, serif;
+    }
+
+    html {
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      background: #f2f4f6;
+      padding: 0;
+    }
+
+    .page {
+      max-width: 1050px;
+      margin: 20px auto;
+      background: #ffffff;
+      padding: 30px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    /* ===== HEADER ===== */
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #e0e0e0;
+    }
+
+    .photo {
+      width: 100px;
+      height: 100px;
+      flex-shrink: 0;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .identity h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+      color: #1a1a1a;
+    }
+
+    .identity p {
+      margin: 6px 0 0 0;
+      font-size: 0.95rem;
+      color: #666;
+    }
+
+    /* ===== MAIN GRID ===== */
+    .main {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 30px;
+    }
+
+    /* ===== SIDEBAR ===== */
+    .sidebar {
+      background: #f5f7fa;
+      padding: 20px;
+      border-radius: 8px;
+      border-left: 4px solid #2563eb;
+      height: fit-content;
+    }
+
+    .side-block {
+      margin-bottom: 20px;
+    }
+
+    .side-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .side-title {
+      background: #e0e7ff;
+      color: #2563eb;
+      padding: 8px 10px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      margin-bottom: 10px;
+      border-radius: 4px;
+    }
+
+    .side-block p {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      margin: 6px 0;
+      color: #333;
+    }
+
+    .side-block li {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      margin: 5px 0;
+      color: #333;
+    }
+
+    .side-block ul {
+      padding-left: 18px;
+      margin: 0;
+      list-style-type: disc;
+    }
+
+    /* ===== CONTENT ===== */
+    .content-block {
+      margin-bottom: 25px;
+    }
+
+    .content-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .content-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      border-bottom: 2px solid #e0e0e0;
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+      color: #2563eb;
+      text-transform: uppercase;
+    }
+
+    .content-block p {
+      font-size: 0.9rem;
+      line-height: 1.8;
+      color: #444;
+      text-align: justify;
+    }
+
+    .job {
+      margin-bottom: 18px;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #2563eb;
+      margin-bottom: 4px;
+    }
+
+    .job-sub {
+      font-size: 0.85rem;
+      margin: 2px 0 8px 0;
+      color: #666;
+      font-style: italic;
+    }
+
+    .job ul {
+      padding-left: 18px;
+      margin: 0;
+      list-style-type: disc;
+    }
+
+    .job li {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: #444;
+      margin-bottom: 6px;
+    }
+
+    /* ===== TABLET (768px - 1024px) ===== */
+    @media (max-width: 1024px) {
+      .page {
+        margin: 15px auto;
+        padding: 25px;
+      }
+
+      .main {
+        grid-template-columns: 220px 1fr;
+        gap: 25px;
+      }
+
+      .sidebar {
+        padding: 18px;
+      }
+
+      .identity h1 {
+        font-size: 1.6rem;
+      }
+
+      .header {
+        gap: 18px;
+      }
+    }
+
+    /* ===== MOBILE (max-width: 768px) ===== */
+    @media (max-width: 768px) {
+      .page {
+        margin: 0;
+        padding: 20px;
+        box-shadow: none;
+      }
+
+      html {
+        font-size: 14px;
+      }
+
+      .header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+        margin-bottom: 15px;
+        padding-bottom: 15px;
+      }
+
+      .photo {
+        width: 80px;
+        height: 80px;
+      }
+
+      .identity h1 {
+        font-size: 1.4rem;
+      }
+
+      .identity p {
+        font-size: 0.85rem;
+      }
+
+      .main {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .sidebar {
+        background: #f5f7fa;
+        padding: 15px;
+        order: 2;
+        border-left: none;
+        border-top: 4px solid #2563eb;
+      }
+
+      .side-title {
+        font-size: 0.8rem;
+        padding: 6px 8px;
+      }
+
+      .side-block p {
+        font-size: 0.85rem;
+      }
+
+      .side-block li {
+        font-size: 0.85rem;
+      }
+
+      .content-title {
+        font-size: 0.85rem;
+        margin-bottom: 10px;
+      }
+
+      .content-block p,
+      .job li {
+        font-size: 0.85rem;
+        text-align: left;
+      }
+
+      .job-header {
+        font-size: 0.85rem;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .job-sub {
+        font-size: 0.8rem;
+      }
+
+      .side-block ul,
+      .job ul {
+        padding-left: 16px;
+      }
+    }
+
+    /* ===== SMALL MOBILE (max-width: 480px) ===== */
+    @media (max-width: 480px) {
+      .page {
+        padding: 15px;
+      }
+
+      html {
+        font-size: 13px;
+      }
+
+      .identity h1 {
+        font-size: 1.2rem;
+      }
+
+      .photo {
+        width: 70px;
+        height: 70px;
+      }
+
+      .side-block p {
+        font-size: 0.8rem;
+        line-height: 1.5;
+      }
+
+      .content-title {
+        font-size: 0.75rem;
+        padding-bottom: 6px;
+      }
+    }
+
+    /* ===== PRINT ===== */
+    @media print {
+      body {
+        background: white;
+      }
+
+      .page {
+        margin: 0;
+        box-shadow: none;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="header">
+      <div class="photo">
+        <img src="asset/image.jpg" alt="Foto Profil Mikail">
+      </div>
+      <div class="identity">
+        <h1>Mikail Muhammad Jibril</h1>
+        <p>S1 Teknik Informatika</p>
+      </div>
+    </div>
+
+    <div class="main">
+      <div class="sidebar">
+        <div class="side-block">
+          <div class="side-title">KONTAK</div>
+          <p><strong>WhatsApp</strong><br>+62 851 7538 5290</p>
+          <p><strong>LinkedIn</strong><br>Mikail Muhammad Jibril</p>
+          <p><strong>Email</strong><br>mikailjibril@gmail.com</p>
+          <p><strong>Domisili</strong><br>Bandung</p>
+        </div>
+
+        <div class="side-block">
+          <div class="side-title">KEAHLIAN</div>
+          <ul>
+            <li>Bela Diri</li>
+            <li>Video Editor</li>
+            <li>Komunikasi</li>
+          </ul>
+        </div>
+
+        <div class="side-block">
+          <div class="side-title">SOFTWARE</div>
+          <ul>
+            <li>Adobe Premiere Pro</li>
+            <li>Adobe Photoshop</li>
+            <li>Adobe Illustrator</li>
+            <li>Adobe Audition</li>
+            <li>Canva</li>
+          </ul>
+        </div>
+
+        <div class="side-block">
+          <div class="side-title">PENDIDIKAN</div>
+          <p><strong>S1 Teknik Informatika</strong><br>Institut Teknologi PLN<br>2024 - Sekarang</p>
+        </div>
+      </div>
+
+      <div>
+        <div class="content-block">
+          <div class="content-title">PROFIL</div>
+          <p>
+            Mahasiswa Institut Teknologi PLN, lulusan SMK Negeri 2 jurusan Multimedia. Memiliki karakter pekerja keras, berkomitmen tinggi terhadap tanggung jawab, serta mampu berkomunikasi dan berkolaborasi dengan baik dalam tim. Dikenal memiliki kemampuan interpersonal yang baik dan semangat tinggi untuk terus belajar serta mengembangkan diri di bidang yang digeluti.
+          </p>
+        </div>
+
+        <div class="content-block">
+          <div class="content-title">PENGALAMAN KERJA</div>
+
+          <div class="job">
+            <div class="job-header">
+              <span>IT Support</span>
+              <span>2023 - 2024</span>
+            </div>
+            <div class="job-sub">RS Bhayangkara</div>
+            <ul>
+              <li>Video dan desain grafis.</li>
+              <li>Pemeliharaan dan perbaikan perangkat elektronik seperti PC dan laptop.</li>
+              <li>Terlibat dalam pekerjaan lapangan, termasuk instalasi serta penarikan kabel LAN (Local Area Network) untuk mendukung infrastruktur jaringan rumah sakit.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
